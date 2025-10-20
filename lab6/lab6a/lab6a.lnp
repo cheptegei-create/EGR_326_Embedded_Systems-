@@ -1,0 +1,12 @@
+--cpu=Cortex-M4.fp.sp
+".\testmain.o"
+".\ili9341.o"
+".\rccconfig.o"
+".\spi.o"
+".\retarget_io.o"
+".\startup_stm32f446xx.o"
+".\system_stm32f4xx.o"
+--strict --scatter ".\lab6a.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\lab6a.map" -o .\lab6a.axf
